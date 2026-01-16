@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>Bomb & Giant Tetris</title>
+    <style>
+        body { background: #1a1a1a; color: white; display: flex; flex-direction: column; align-items: center; font-family: 'Segoe UI', sans-serif; height: 100vh; margin: 0; justify-content: center; }
+        #game-ui { display: flex; gap: 20px; padding: 20px; background: #2d2d2d; border-radius: 15px; box-shadow: 0 0 40px rgba(0,0,0,0.8); }
+        canvas { background: #000; border: 2px solid #444; display: block; border-radius: 5px; }
+        .side-panel { display: flex; flex-direction: column; gap: 15px; width: 110px; }
+        .box { background: #121212; border: 1px solid #444; padding: 10px; text-align: center; border-radius: 8px; }
+        .label { font-size: 11px; color: #888; margin-bottom: 5px; letter-spacing: 1px; }
+        .value { font-size: 20px; font-weight: bold; color: #00ffaa; }
+        .controls { margin-top: 15px; font-size: 12px; color: #aaa; text-align: center; line-height: 1.5; }
+        .bomb-info { color: #ff4d4d; font-weight: bold; }
+        .giant-info { color: #ffcc00; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <h1 style="margin-bottom: 10px; letter-spacing: 2px;">BOMB & GIANT TETRIS</h1>
+
+    <div id="game-ui">
+        <div class="side-panel">
+            <div class="box">
+                <div class="label">HOLD</div>
+                <canvas id="holdCanvas" width="90" height="90"></canvas>
+            </div>
+        </div>
+
+        <canvas id="game" width="240" height="480"></canvas>
+
+        <div class="side-panel">
+            <div class="box">
+                <div class="label">NEXT</div>
+                <canvas id="nextCanvas" width="90" height="90"></canvas>
+            </div>
+            <div class="box">
+                <div class="label">SCORE</div>
+                <div id="
